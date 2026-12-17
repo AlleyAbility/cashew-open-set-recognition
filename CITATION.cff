@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the repository and original CCMT dataset."
+title: "Open-Set Recognition of Unseen Cashew Pests and Diseases"
+type: software
+authors:
+  - family-names: Rashid
+    given-names: Abdulhamid Aley
+version: "0.1.0"

@@ -1,0 +1,13 @@
+{
+  "dataset_doi": "10.17632/bwh3zbpkpv.1",
+  "paper_reported_total": 6549,
+  "located_images": 6549,
+  "valid_images": 6549,
+  "invalid_images": 0,
+  "valid_per_class": {"anthracnose": 1729, "gummosis": 392, "healthy": 1368, "leaf miner": 1378, "red rust": 1682},
+  "byte_duplicate_groups": 1,
+  "images_in_byte_duplicate_groups": 2,
+  "cross_label_duplicate_groups": 0,
+  "seed": 42,
+  "note": "Transcribed from reported Kaggle output; byte hashes do not establish independent specimens."
+}
